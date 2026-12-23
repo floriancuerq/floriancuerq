@@ -1,8 +1,5 @@
-# Hi there <img src="./wave.gif" width="30px">
-My name is Florian Cuerq, and I'm now studying computer science in Grenoble,France.
+# Florian Cuerq
 
+I'm a software engineer in Grenoble, France, working on connected products.
 
-<!--
-**floriancuerq/floriancuerq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
--->
+More about me at [florian.cuerq.fr](https://florian.cuerq.fr).
